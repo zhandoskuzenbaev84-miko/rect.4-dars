@@ -18,11 +18,12 @@ const Header = () => {
      
   return (
     <div>
-      <div className=' m-[30px] text-center'>
+      <div className=' m-[39px] text-center'>
         <h1 className='text-black'>Hello my name is <span className="text-yellow-400 ">{name}</span></h1>
         <p className='text-black'>This is the day: <span className="text-yellow-400 ">{today}</span></p>
         <p className='text-black'>A random number from 0 to 100:</p><span className="text-yellow-400 ">{randomNumber}</span>
       </div>
+      <h2 className='text-[30px] bg-red-500'>Meyrlan</h2>
       
 
 
